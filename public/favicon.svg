@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="48" height="48">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C62828"/>
+      <stop offset="100%" style="stop-color:#8E0000"/>
+    </linearGradient>
+    <linearGradient id="horn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F9A825"/>
+      <stop offset="100%" style="stop-color:#FFD54F"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="url(#bg)" stroke="#F9A825" stroke-width="2"/>
+  <!-- Left horn -->
+  <path d="M20 38 Q15 20 8 12 Q12 18 22 28 Z" fill="url(#horn)"/>
+  <!-- Right horn -->
+  <path d="M80 38 Q85 20 92 12 Q88 18 78 28 Z" fill="url(#horn)"/>
+  <!-- Head -->
+  <ellipse cx="50" cy="48" rx="30" ry="24" fill="#1A237E"/>
+  <!-- Left eye -->
+  <circle cx="38" cy="42" r="5" fill="#C62828"/>
+  <circle cx="39" cy="41" r="2" fill="#FFD54F"/>
+  <!-- Right eye -->
+  <circle cx="62" cy="42" r="5" fill="#C62828"/>
+  <circle cx="63" cy="41" r="2" fill="#FFD54F"/>
+  <!-- Nose/snout -->
+  <ellipse cx="50" cy="58" rx="16" ry="10" fill="#0D1453"/>
+  <!-- Nostrils -->
+  <ellipse cx="43" cy="58" rx="4" ry="3" fill="#C62828"/>
+  <ellipse cx="57" cy="58" rx="4" ry="3" fill="#C62828"/>
+  <!-- Nose ring -->
+  <path d="M44 63 Q50 72 56 63" fill="none" stroke="#F9A825" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- W T text -->
+  <text x="50" y="84" text-anchor="middle" font-family="serif" font-weight="bold" font-size="14" fill="#F9A825">WT</text>
+</svg>
